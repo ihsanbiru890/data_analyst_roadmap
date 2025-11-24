@@ -1,0 +1,8 @@
+Halo ihsanbiru!
+Ini adalah file percobaan untuk latihan manipulasi file Python.
+
+Baris 1: Belajar open() dan read()
+Baris 2: Belajar membaca file baris per baris
+Baris 3: Belajar menutup file dengan benar
+
+Semangat terus belajar Python ya, ihsanbiru!
